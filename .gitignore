@@ -1,0 +1,21 @@
+# secrets and private business data - never commit these
+.env
+data/
+*.db
+*.sqlite
+*.xlsx
+*.xls
+*.csv
+!sample_data/*.xlsx
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# playwright / logs
+logs/
+*.log
+.streamlit/secrets.toml
